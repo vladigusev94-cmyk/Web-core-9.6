@@ -1,0 +1,27 @@
+.container {
+    display: flex;
+    max-width: 1200px;
+    height: 1000px;   
+    margin: 0 auto;
+    gap: 200px;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+}
+
+
+
+.left-side {
+    width: 200px;
+    height: 50%;
+    background-color: blue;
+   
+}
+
+
+.right-side {
+    width: 200px;
+    height: 50%;
+    background-color: red;
+    
+}
